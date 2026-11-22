@@ -9,7 +9,7 @@ export const expeditions: Expedition[] = [
     city: 'Кейптаун, Стелленбош',
     industries: ['Энергетика и ресурсы', 'Агропром'],
     dates: '15-21 ноября 2026',
-    status: 'active',
+    status: 'completed',
     description: '',
     shortDescription: 'Неделя погружения в экономику ЮАР: встречи с компаниями, визиты на производства, работа с экспертами и поиск точек роста для вашего бизнеса.',
     heroSketch: '/images/expeditions/UAR-bgExpeditions.webp',
@@ -97,10 +97,10 @@ export const expeditions: Expedition[] = [
     ],
     // additionalInfo: 'Мы полностью берём на себя организацию экспедиции и решение всех операционных вопросов. Вы занимаетесь бизнесом и нетворкингом - обо всём остальном позаботится команда FExperience.',
     showDatesInMenu: true,
-    // ВКЛЮЧИТЬ ТАЙМЕР ВЬЕТНАМА: поменять enabled на true.
+    // Таймер включён после завершения экспедиции в ЮАР.
     // Дата уже стоит (= startDate). Блок на странице подхватится сам.
     timer: {
-    enabled: false,
+    enabled: true,
     targetDate: '2027-03-14T00:00:00Z', // = startDate экспедиции
     label: 'До старта экспедиции во Вьетнам',
   },
