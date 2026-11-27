@@ -115,7 +115,7 @@ export const expeditionEditorial: Record<string, ExpeditionEditorial> = {
         'Поездка во Вьетнам — это возможность погрузиться в один из самых динамичных рынков Юго-Восточной Азии. За пять дней вы проведёте деловые встречи с представителями торговых палат, локальными производителями и дистрибьюторами.',
         'Вы узнаете о регуляторных особенностях ведения бизнеса, построите контакты для долгосрочного партнёрства и увидите страну изнутри — от Ханоля до Хошимина.',
       ],
-      photo: '/images/program/vietnam-day2.jpg',
+      photo: '/images/program/vietnam-day2.webp',
       fact: { value: '6', label: 'рабочих дней деловой программы' },
     },
     route: {
@@ -134,10 +134,10 @@ export const expeditionEditorial: Record<string, ExpeditionEditorial> = {
       headline: 'Что вы увидите и с кем встретитесь',
       text: 'Живые встречи с локальным бизнесом и представителями РФ на рынке — от производств до торговых палат.',
       shots: [
-        { src: '/images/program/vietnam-day3.jpg', caption: 'Особенности деловой среды', variant: 'main' },
-        { src: '/images/program/vietnam-day4.jpg', caption: 'Перелёт в Хошимин', variant: 'small' },
-        { src: '/images/program/vietnam-day5.jpg', caption: 'Кейсы и культурное погружение', variant: 'small' },
-        { src: '/images/program/vietnam-day6.jpg', caption: 'Нетворкинг и завершение', variant: 'wide' },
+        { src: '/images/program/vietnam-day3.webp', caption: 'Особенности деловой среды', variant: 'main' },
+        { src: '/images/program/vietnam-day4.webp', caption: 'Перелёт в Хошимин', variant: 'small' },
+        { src: '/images/program/vietnam-day5.webp', caption: 'Кейсы и культурное погружение', variant: 'small' },
+        { src: '/images/program/vietnam-day6.webp', caption: 'Нетворкинг и завершение', variant: 'wide' },
       ],
     },
     result: {
