@@ -42,7 +42,7 @@ const HERO_EXPEDITIONS = expeditions
 // Вернуть видео — раскомментировать <video>, удалить запись и <Image --desktop />.
 const HERO_STILLS: Record<string, string> = {
   'south-africa': '/images/expeditions/south-africaC.webp',
-  vietnam: '/videos/VietnamMen.webp',
+  vietnam: '/images/expeditions/VietnamMenNew.webp',
 };
 
 function HeroSeal({ slug }: { slug: string }) {
