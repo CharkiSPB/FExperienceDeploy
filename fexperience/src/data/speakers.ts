@@ -101,11 +101,11 @@ export const speakers: Speaker[] = [
     forbesLabel: 'Forbes Russia',
     expeditionSlugs: ['south-africa', 'vietnam']
   },
-  {
-    id: 13, name: 'Фам Динь Юинь', role: 'Бизнес-консультант, предприниматель', company: '', photo: '/images/speakers/FamDin1.webp', photoAlt: 'Фам Динь Юинь — Бизнес-консультант, предприниматель',
-    bio: '', isTop: true, topic: '', achievement: '',
-    expeditionSlugs: ['vietnam']
-  },
+  // {
+  //   id: 13, name: 'Фам Динь Юинь', role: 'Бизнес-консультант, предприниматель', company: '', photo: '/images/speakers/FamDin1.webp', photoAlt: 'Фам Динь Юинь — Бизнес-консультант, предприниматель',
+  //   bio: '', isTop: true, topic: '', achievement: '',
+  //   expeditionSlugs: ['vietnam']
+  // },
   {
     id: 14, name: 'Иван Щербаков', role: 'Инвестор. Серийный предприниматель. Co-founder премиального консьерж-сервиса Beyond.', company: '', photo: '/images/speakers/sherbakovI1.webp', photoAlt: 'Иван Щербаков — Инвестор. Серийный предприниматель',
     bio: '', isTop: true, topic: '', achievement: '',
